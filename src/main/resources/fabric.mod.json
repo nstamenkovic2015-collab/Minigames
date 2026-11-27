@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "miniarcade",
+  "version": "1.0.0",
+  "name": "Mini Arcade",
+  "description": "Client-side mini games (Slots, Blackjack, Mines, Crash, Higher or Lower) with fake coins. Just for fun.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/miniarcade/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.miniarcade.MiniArcade"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
